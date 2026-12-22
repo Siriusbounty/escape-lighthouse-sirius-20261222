@@ -1,0 +1,32 @@
+/* The Last Lighthouse Keeper: one storm-lit room, centred on a dark page. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #04141a; }
+body {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  font-family: Georgia, "Times New Roman", serif;
+  overflow: hidden;
+}
+#stage { position: relative; line-height: 0; }
+#room {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+  background: #07222b;
+  box-shadow: 0 24px 90px rgba(0, 0, 0, 0.75), 0 0 0 1px #173f4a;
+  cursor: pointer;
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-user-select: none;
+}
+#fallback {
+  position: absolute;
+  inset: auto 24px 18px 24px;
+  margin: 0;
+  color: #d8c493;
+  font-size: 15px;
+  line-height: 1.45;
+  text-align: center;
+  pointer-events: none;
+}
