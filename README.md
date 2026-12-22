@@ -5,7 +5,8 @@
 [![reward](https://make.fun/badge/best-escape-room-game-20261221-1600/Siriusbounty/escape-lighthouse-sirius-20261222/reward.svg)](https://make.fun/c/best-escape-room-game-20261221-1600)
 
 An escape room in a single storm-lit frame, built for the
-[best escape room game bounty on make.fun](https://make.fun/c/best-escape-room-game-20261221-1600).
+[best escape room game bounty on make.fun](https://make.fun/bounty/best-escape-room-game-20261221-1600)
+([competition page](https://make.fun/c/best-escape-room-game-20261221-1600)).
 
 The storm has locked you inside the keeper's round room at the top of the
 lighthouse. The great lens is dark, a ship is feeling its way toward the
